@@ -29,7 +29,7 @@ You will need a JDK supported by the Spring Boot release you choose, a code edit
 | 03 | [Project files, packages, and build tools](chapters/03-project-files-packages-and-build-tools.md) | Complete |
 | 04 | [Inversion of control and dependency injection](chapters/04-inversion-of-control-and-dependency-injection.md) | Complete |
 | 05 | [Configuration properties and profiles](chapters/05-configuration-properties-and-profiles.md) | Complete |
-| 06 | [HTTP and REST API basics](chapters/06-http-and-rest-api-basics.md) | Planned |
+| 06 | [HTTP and REST API basics](chapters/06-http-and-rest-api-basics.md) | Complete |
 | 07 | [Controllers, routes, and request parameters](chapters/07-controllers-routes-and-request-parameters.md) | Planned |
 | 08 | [JSON, DTOs, and response design](chapters/08-json-dtos-and-response-design.md) | Planned |
 | 09 | [Input validation and user-friendly errors](chapters/09-input-validation-and-user-friendly-errors.md) | Planned |
