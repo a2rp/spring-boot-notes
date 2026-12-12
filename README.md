@@ -36,7 +36,7 @@ You will need a JDK supported by the Spring Boot release you choose, a code edit
 | 10 | [Exception handling and API error format](chapters/10-exception-handling-and-api-error-format.md) | Complete |
 | 11 | [Services, business rules, and layering](chapters/11-services-business-rules-and-layering.md) | Complete |
 | 12 | [SQL basics and data modeling](chapters/12-sql-database-basics-and-data-modeling.md) | Complete |
-| 13 | [JPA entities and Spring Data repositories](chapters/13-jpa-entities-and-spring-data-repositories.md) | Planned |
+| 13 | [JPA entities and Spring Data repositories](chapters/13-jpa-entities-and-spring-data-repositories.md) | Complete |
 | 14 | [Queries, pagination, and sorting](chapters/14-queries-pagination-and-sorting.md) | Planned |
 | 15 | [Transactions and data integrity](chapters/15-transactions-and-data-integrity.md) | Planned |
 | 16 | [Schema migrations and database environments](chapters/16-schema-migrations-and-database-environments.md) | Planned |
