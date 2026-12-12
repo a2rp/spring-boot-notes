@@ -25,7 +25,7 @@ You will need a JDK supported by the Spring Boot release you choose, a code edit
 |---|---|---|
 | 00 | [Java, HTTP, and terminal basics](chapters/00-prerequisites-java-http-and-terminal.md) | Complete |
 | 01 | [Spring and Spring Boot overview](chapters/01-spring-and-spring-boot-overview.md) | Complete |
-| 02 | [Create and run your first application](chapters/02-create-and-run-your-first-application.md) | Planned |
+| 02 | [Create and run your first application](chapters/02-create-and-run-your-first-application.md) | Complete |
 | 03 | [Project files, packages, and build tools](chapters/03-project-files-packages-and-build-tools.md) | Planned |
 | 04 | [Inversion of control and dependency injection](chapters/04-inversion-of-control-and-dependency-injection.md) | Planned |
 | 05 | [Configuration properties and profiles](chapters/05-configuration-properties-and-profiles.md) | Planned |
