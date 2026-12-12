@@ -51,7 +51,7 @@ You will need a JDK supported by the Spring Boot release you choose, a code edit
 | 25 | [Build JARs, Docker, and deployment](chapters/25-build-jars-docker-and-deployment.md) | Complete |
 | 26 | [Capstone: build a complete REST API](chapters/26-capstone-build-a-complete-rest-api.md) | Complete |
 | 27 | [Practice exercises, challenges, and solutions](chapters/27-practice-exercises-challenges-and-solutions.md) | Complete |
-| 28 | [Glossary, troubleshooting, and next steps](chapters/28-glossary-troubleshooting-and-next-steps.md) | Planned |
+| 28 | [Glossary, troubleshooting, and next steps](chapters/28-glossary-troubleshooting-and-next-steps.md) | Complete |
 
 ## Learning outcomes
 
@@ -59,7 +59,30 @@ By the end of the course, you should be able to generate and run a Spring Boot p
 
 ## Capstone project
 
-The course builds toward a reading-list API. The finished application should let clients create, view, search, update, and delete books; validate input; persist records in a relational database; return consistent errors; protect write operations; include automated tests and API documentation; and expose a safe health check. The capstone chapter will give a step-by-step implementation plan and a final verification checklist.
+The course builds toward a reading-list API. The finished application should let clients create, view, search, update, and delete books; validate input; persist records in a relational database; return consistent errors; protect write operations; include automated tests and API documentation; and expose a safe health check. [Chapter 26](chapters/26-capstone-build-a-complete-rest-api.md) provides the implementation plan and final verification checklist.
+
+## How examples and exercises work
+
+Examples are learning starting points, not drop-in production recipes. Run them in a small project that uses a compatible Java and Spring Boot version, then change one thing and observe the result. Some examples omit surrounding imports or project setup when a chapter focuses on one concept; the chapter explains assumptions where they matter.
+
+Each chapter includes practice questions or a challenge followed by an answer or worked solution. Try the task first, then compare your reasoning with the answer. If your solution differs, check whether it meets the same behavior and safety requirements rather than copying the sample mechanically. Use the troubleshooting chapter to investigate unexpected results.
+
+## Suggested project verification loop
+
+From the project root, use the Maven Wrapper included in your generated project:
+
+```bash
+./mvnw test
+./mvnw package
+```
+
+On Windows PowerShell, invoke `mvnw.cmd` from the project root. A successful test run checks the tests that exist; it does not prove every behavior is covered. Before sharing or deploying an application, also review configuration, database migrations, authentication and authorization rules, logs, and secret handling. Check the official documentation for the exact Java and Spring Boot versions your project uses.
+
+## A sensible path through the material
+
+Study Chapters 00–05 to understand Java/build and Spring foundations. Chapters 06–11 develop the HTTP API and application layers. Chapters 12–16 add persistence and database change management. Chapters 17–18 cover security; Chapters 19–24 cover verification, integration, and operations; Chapter 25 introduces packaging and deployment. Finish with the capstone, practice set, and glossary/troubleshooting reference. Return to individual chapters whenever a project task calls for them.
+
+The course is complete as a set of study notes, but learning continues through building and reviewing projects. Framework behavior, security guidance, and supported versions can change; use official documentation when selecting versions or making production decisions.
 
 ## Safety and good practice
 
