@@ -27,7 +27,7 @@ You will need a JDK supported by the Spring Boot release you choose, a code edit
 | 01 | [Spring and Spring Boot overview](chapters/01-spring-and-spring-boot-overview.md) | Complete |
 | 02 | [Create and run your first application](chapters/02-create-and-run-your-first-application.md) | Complete |
 | 03 | [Project files, packages, and build tools](chapters/03-project-files-packages-and-build-tools.md) | Complete |
-| 04 | [Inversion of control and dependency injection](chapters/04-inversion-of-control-and-dependency-injection.md) | Planned |
+| 04 | [Inversion of control and dependency injection](chapters/04-inversion-of-control-and-dependency-injection.md) | Complete |
 | 05 | [Configuration properties and profiles](chapters/05-configuration-properties-and-profiles.md) | Planned |
 | 06 | [HTTP and REST API basics](chapters/06-http-and-rest-api-basics.md) | Planned |
 | 07 | [Controllers, routes, and request parameters](chapters/07-controllers-routes-and-request-parameters.md) | Planned |
