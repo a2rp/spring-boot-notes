@@ -39,7 +39,7 @@ You will need a JDK supported by the Spring Boot release you choose, a code edit
 | 13 | [JPA entities and Spring Data repositories](chapters/13-jpa-entities-and-spring-data-repositories.md) | Complete |
 | 14 | [Queries, pagination, and sorting](chapters/14-queries-pagination-and-sorting.md) | Complete |
 | 15 | [Transactions and data integrity](chapters/15-transactions-and-data-integrity.md) | Complete |
-| 16 | [Schema migrations and database environments](chapters/16-schema-migrations-and-database-environments.md) | Planned |
+| 16 | [Schema migrations and database environments](chapters/16-schema-migrations-and-database-environments.md) | Complete |
 | 17 | [Authentication, passwords, and Spring Security](chapters/17-authentication-passwords-and-spring-security.md) | Planned |
 | 18 | [Authorization, roles, CORS, and CSRF](chapters/18-authorization-roles-cors-and-csrf.md) | Planned |
 | 19 | [Testing Java services and web APIs](chapters/19-testing-java-services-and-web-apis.md) | Planned |
