@@ -33,7 +33,7 @@ You will need a JDK supported by the Spring Boot release you choose, a code edit
 | 07 | [Controllers, routes, and request parameters](chapters/07-controllers-routes-and-request-parameters.md) | Complete |
 | 08 | [JSON, DTOs, and response design](chapters/08-json-dtos-and-response-design.md) | Complete |
 | 09 | [Input validation and user-friendly errors](chapters/09-input-validation-and-user-friendly-errors.md) | Complete |
-| 10 | [Exception handling and API error format](chapters/10-exception-handling-and-api-error-format.md) | Planned |
+| 10 | [Exception handling and API error format](chapters/10-exception-handling-and-api-error-format.md) | Complete |
 | 11 | [Services, business rules, and layering](chapters/11-services-business-rules-and-layering.md) | Planned |
 | 12 | [SQL basics and data modeling](chapters/12-sql-database-basics-and-data-modeling.md) | Planned |
 | 13 | [JPA entities and Spring Data repositories](chapters/13-jpa-entities-and-spring-data-repositories.md) | Planned |
