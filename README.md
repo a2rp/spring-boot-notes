@@ -48,7 +48,7 @@ You will need a JDK supported by the Spring Boot release you choose, a code edit
 | 22 | [File uploads and static resources](chapters/22-file-uploads-and-static-resources.md) | Complete |
 | 23 | [Scheduled tasks and background jobs](chapters/23-scheduled-tasks-and-background-jobs.md) | Complete |
 | 24 | [Logging, Actuator, health, and observability](chapters/24-logging-actuator-health-and-observability.md) | Complete |
-| 25 | [Build JARs, Docker, and deployment](chapters/25-build-jars-docker-and-deployment.md) | Planned |
+| 25 | [Build JARs, Docker, and deployment](chapters/25-build-jars-docker-and-deployment.md) | Complete |
 | 26 | [Capstone: build a complete REST API](chapters/26-capstone-build-a-complete-rest-api.md) | Planned |
 | 27 | [Practice exercises, challenges, and solutions](chapters/27-practice-exercises-challenges-and-solutions.md) | Planned |
 | 28 | [Glossary, troubleshooting, and next steps](chapters/28-glossary-troubleshooting-and-next-steps.md) | Planned |
