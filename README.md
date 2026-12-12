@@ -44,7 +44,7 @@ You will need a JDK supported by the Spring Boot release you choose, a code edit
 | 18 | [Authorization, roles, CORS, and CSRF](chapters/18-authorization-roles-cors-and-csrf.md) | Complete |
 | 19 | [Testing Java services and web APIs](chapters/19-testing-java-services-and-web-apis.md) | Complete |
 | 20 | [API documentation and versioning](chapters/20-api-documentation-and-versioning.md) | Complete |
-| 21 | [Calling other APIs, timeouts, and retries](chapters/21-calling-other-apis-timeouts-and-retries.md) | Planned |
+| 21 | [Calling other APIs, timeouts, and retries](chapters/21-calling-other-apis-timeouts-and-retries.md) | Complete |
 | 22 | [File uploads and static resources](chapters/22-file-uploads-and-static-resources.md) | Planned |
 | 23 | [Scheduled tasks and background jobs](chapters/23-scheduled-tasks-and-background-jobs.md) | Planned |
 | 24 | [Logging, Actuator, health, and observability](chapters/24-logging-actuator-health-and-observability.md) | Planned |
