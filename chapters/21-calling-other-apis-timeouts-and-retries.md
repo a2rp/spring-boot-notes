@@ -79,3 +79,7 @@ Configure finite connect and response timeouts on the selected HTTP client. Put 
 - Retry only transient errors with a bounded policy and backoff.
 - Protect write operations with idempotency because timeouts do not prove failure.
 - Keep remote credentials and sensitive response data out of logs.
+
+## References
+
+- [Spring Boot reference](https://docs.spring.io/spring-boot/reference/); [Spring MVC reference](https://docs.spring.io/spring-framework/reference/web/webmvc.html); [Spring REST service guide](https://spring.io/guides/gs/rest-service)

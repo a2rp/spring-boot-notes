@@ -129,3 +129,7 @@ There is no database because the sample value is fixed. If the choice becomes da
 - Controllers, services, and repositories have different responsibilities.
 - Add infrastructure when the feature needs it, not merely because it exists.
 - Use Initializr and the official requirements for the Boot/JDK versions in your project.
+
+## References
+
+- [Spring Boot reference](https://docs.spring.io/spring-boot/reference/); [Spring Boot getting started](https://spring.io/projects/spring-boot)

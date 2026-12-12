@@ -153,3 +153,7 @@ Register a production bean that returns `Clock.systemUTC()`. In a unit test, pas
 - Component scanning must include the package containing each component.
 - Qualifier and primary annotations resolve multiple-bean choices.
 - A plain Java class can often be unit-tested without starting Spring.
+
+## References
+
+- [Spring Boot reference](https://docs.spring.io/spring-boot/reference/); [Spring Boot getting started](https://spring.io/projects/spring-boot)

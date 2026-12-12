@@ -138,3 +138,7 @@ Place the test under `src/test/java/com/example/library/service`. Run `./mvnw -D
 - Use Maven Wrapper commands from the project root.
 - Add only needed dependencies and use versions compatible with your Boot release.
 - Test plain business logic without starting Spring when possible.
+
+## References
+
+- [Spring Boot reference](https://docs.spring.io/spring-boot/reference/); [Spring Boot getting started](https://spring.io/projects/spring-boot)

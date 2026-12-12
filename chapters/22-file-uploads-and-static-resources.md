@@ -78,3 +78,7 @@ Reject empty or oversized input, inspect the actual file format with a trusted p
 - Generate server-side names and prevent path traversal.
 - Keep private uploads outside public static resources and check ownership on download.
 - Return safe identifiers rather than filesystem paths.
+
+## References
+
+- [Spring Boot reference](https://docs.spring.io/spring-boot/reference/); [Spring Boot getting started](https://spring.io/projects/spring-boot)

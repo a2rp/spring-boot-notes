@@ -67,3 +67,7 @@ Write a contract for deleting book 42. Include success, missing resource, authen
 - OpenAPI helps tools and people, but review its generated contract.
 - Prefer additive changes when existing clients must keep working.
 - Version and deprecate public changes deliberately, with a migration plan.
+
+## References
+
+- [Spring Boot reference](https://docs.spring.io/spring-boot/reference/); [Spring MVC reference](https://docs.spring.io/spring-framework/reference/web/webmvc.html); [Spring REST service guide](https://spring.io/guides/gs/rest-service)

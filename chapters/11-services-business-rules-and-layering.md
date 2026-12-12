@@ -89,3 +89,7 @@ The service should trim and validate the title first, load the book or throw `Bo
 - Put state-dependent business rules in services and durable invariants in database constraints.
 - Reuse the same service from multiple entry points instead of duplicating rules.
 - Test service behavior with a fake or mock repository; test repository queries separately.
+
+## References
+
+- [Spring Boot reference](https://docs.spring.io/spring-boot/reference/); [Spring Boot getting started](https://spring.io/projects/spring-boot)

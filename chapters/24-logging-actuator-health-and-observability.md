@@ -74,3 +74,7 @@ First check request latency and error-rate metrics by bounded route template and
 - Keep metric labels bounded and avoid personal identifiers.
 - Expose only necessary Actuator endpoints and protect management access.
 - Design health checks to support recovery rather than amplify outages.
+
+## References
+
+- [Spring Boot reference](https://docs.spring.io/spring-boot/reference/); [Spring Boot getting started](https://spring.io/projects/spring-boot)

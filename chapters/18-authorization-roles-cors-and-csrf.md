@@ -78,3 +78,7 @@ Use method-specific request matchers: GET requires READER or EDITOR; POST and DE
 - CORS is a browser policy, not authentication.
 - CSRF defenses matter when browsers automatically attach credentials.
 - Test the full identity/action matrix and use least privilege.
+
+## References
+
+- [Spring Boot reference](https://docs.spring.io/spring-boot/reference/); [Spring Security reference](https://docs.spring.io/spring-security/reference/); [Spring Boot security](https://docs.spring.io/spring-boot/reference/web/spring-security.html)

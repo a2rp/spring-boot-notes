@@ -109,3 +109,7 @@ Declare `List<Book> findByTitleContainingIgnoreCase(String text)` in BookReposit
 - Repositories provide common operations and derived queries.
 - Put repository access behind services and map entities to DTOs.
 - Treat relationships and schema changes deliberately; avoid exposing lazy entities directly.
+
+## References
+
+- [Spring Boot reference](https://docs.spring.io/spring-boot/reference/); [Spring Data JPA reference](https://docs.spring.io/spring-data/jpa/reference/); [Spring Boot SQL data access](https://docs.spring.io/spring-boot/reference/data/sql.html)

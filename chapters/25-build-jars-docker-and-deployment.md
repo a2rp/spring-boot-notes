@@ -93,3 +93,7 @@ Your reading-list API is ready for a test environment. Write a checklist coverin
 - Keep secrets and environment-specific configuration outside the image.
 - Plan migrations for rolling deployments and important data.
 - Verify the release using health, smoke tests, logs, metrics, and a recovery plan.
+
+## References
+
+- [Spring Boot reference](https://docs.spring.io/spring-boot/reference/); [Spring Boot getting started](https://spring.io/projects/spring-boot)

@@ -100,3 +100,7 @@ Use a web-slice test for BookController. Mock BookService to return a BookRespon
 - Isolate tests from production resources and nondeterministic time.
 - Add boundary cases and security cases, not only happy paths.
 - Run the wrapper test command before each push.
+
+## References
+
+- [Spring Boot reference](https://docs.spring.io/spring-boot/reference/); [Spring Boot testing](https://docs.spring.io/spring-boot/reference/testing/); [JUnit 5 user guide](https://junit.org/junit5/docs/current/user-guide/)

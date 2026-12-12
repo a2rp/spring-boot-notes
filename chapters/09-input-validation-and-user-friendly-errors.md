@@ -115,3 +115,7 @@ Put `@Valid` on the controller request model or validate query parameters using 
 - Service and database checks protect rules that depend on stored data.
 - Return safe, field-specific messages with a stable error format.
 - Test both invalid examples and exact boundary values.
+
+## References
+
+- [Spring Boot reference](https://docs.spring.io/spring-boot/reference/); [Spring Boot getting started](https://spring.io/projects/spring-boot)

@@ -87,3 +87,7 @@ Configure a `SecurityFilterChain` with `requestMatchers("/api/public/**").permit
 - Use a supported adaptive password hash; never store or log raw passwords.
 - A local Basic-auth demo is not a complete production identity solution.
 - Review version-specific security defaults and use HTTPS for credentials.
+
+## References
+
+- [Spring Boot reference](https://docs.spring.io/spring-boot/reference/); [Spring Security reference](https://docs.spring.io/spring-security/reference/); [Spring Boot security](https://docs.spring.io/spring-boot/reference/web/spring-security.html)

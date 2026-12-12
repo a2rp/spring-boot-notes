@@ -110,3 +110,7 @@ Set `app.catalog.page-size=20` in `application.properties`. Bind it to a configu
 - Bind related settings to a typed configuration object and validate them at startup.
 - Profiles group environment-specific differences; environment variables can override defaults.
 - Never commit secrets. Rotate credentials if they are exposed.
+
+## References
+
+- [Spring Boot reference](https://docs.spring.io/spring-boot/reference/); [Spring Boot getting started](https://spring.io/projects/spring-boot)

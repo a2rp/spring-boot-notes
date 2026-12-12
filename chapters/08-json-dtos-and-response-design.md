@@ -116,3 +116,7 @@ Add a `String summary` component to `CreateBookRequest` and `BookResponse`. Map 
 - The server assigns generated identity and controls which fields leave the application.
 - Explicit mapping makes API changes and security review easier.
 - Treat field names, nullability, and status codes as a contract with clients.
+
+## References
+
+- [Spring Boot reference](https://docs.spring.io/spring-boot/reference/); [Spring Boot getting started](https://spring.io/projects/spring-boot)

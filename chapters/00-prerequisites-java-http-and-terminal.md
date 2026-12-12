@@ -159,3 +159,7 @@ If the title passes validation and the book is saved, return `201 Created`, a Lo
 - HTTP requests contain a method and path, and may also contain headers and a body.
 - Status codes and JSON responses let clients understand what happened.
 - These basics are enough to start; later chapters explain the Spring-specific pieces.
+
+## References
+
+- [Spring Boot reference](https://docs.spring.io/spring-boot/reference/); [Spring MVC reference](https://docs.spring.io/spring-framework/reference/web/webmvc.html); [Spring REST service guide](https://spring.io/guides/gs/rest-service)

@@ -75,3 +75,7 @@ Choose a documented timezone (often UTC for server jobs), configure a daily sche
 - Multiple instances can duplicate local scheduled work.
 - Bound batches, make operations retry-safe, and expose metrics/logs.
 - Use durable job storage when work must survive restarts.
+
+## References
+
+- [Spring Boot reference](https://docs.spring.io/spring-boot/reference/); [Spring Boot getting started](https://spring.io/projects/spring-boot)

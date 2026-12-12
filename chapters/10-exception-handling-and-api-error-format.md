@@ -107,3 +107,7 @@ Handle the Spring validation exception in the advice, map each field error to a 
 - Status codes should match the kind of failure.
 - Give clients safe, stable codes and useful messages.
 - Keep stack traces, SQL, secrets, and sensitive values out of API responses.
+
+## References
+
+- [Spring Boot reference](https://docs.spring.io/spring-boot/reference/); [Spring MVC reference](https://docs.spring.io/spring-framework/reference/web/webmvc.html); [Spring REST service guide](https://spring.io/guides/gs/rest-service)

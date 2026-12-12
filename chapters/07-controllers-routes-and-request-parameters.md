@@ -102,3 +102,7 @@ Use a `@GetMapping("/{id}")` method with `@PathVariable long id`, delegate to `B
 - Use path variables for resource identity and query parameters for filters/options.
 - Return deliberate HTTP statuses and headers, especially for create and delete.
 - Keep business rules in services and use DTOs for public request/response shapes.
+
+## References
+
+- [Spring Boot reference](https://docs.spring.io/spring-boot/reference/); [Spring MVC reference](https://docs.spring.io/spring-framework/reference/web/webmvc.html); [Spring REST service guide](https://spring.io/guides/gs/rest-service)

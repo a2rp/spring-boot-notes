@@ -71,3 +71,7 @@ Create a migration that adds a nullable `summary` column. Deploy code that accep
 - Stage risky changes around existing rows and rolling deployments.
 - Keep database credentials and production data out of source control and tests.
 - Let migration tools control production schema changes.
+
+## References
+
+- [Spring Boot reference](https://docs.spring.io/spring-boot/reference/); [Spring Data JPA reference](https://docs.spring.io/spring-data/jpa/reference/); [Spring Boot SQL data access](https://docs.spring.io/spring-boot/reference/data/sql.html)

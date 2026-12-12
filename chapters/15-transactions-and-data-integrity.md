@@ -89,3 +89,7 @@ Validate that amount is positive, then load both accounts and apply the debit an
 - External HTTP calls are not included in a local database transaction.
 - Database constraints protect durable rules and race conditions.
 - Test rollback and commit behavior against a test database.
+
+## References
+
+- [Spring Boot reference](https://docs.spring.io/spring-boot/reference/); [Spring Data JPA reference](https://docs.spring.io/spring-data/jpa/reference/); [Spring Boot SQL data access](https://docs.spring.io/spring-boot/reference/data/sql.html)

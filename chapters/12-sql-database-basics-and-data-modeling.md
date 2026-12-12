@@ -113,3 +113,7 @@ Create `reader(id, name)` and `book(id, title)` tables, then a join table such a
 - Constraints protect critical invariants, including during concurrent writes.
 - Joins combine related data; normalization reduces duplicated facts.
 - Indexes speed selected reads but add storage and write costs.
+
+## References
+
+- [Spring Boot reference](https://docs.spring.io/spring-boot/reference/); [Spring Data JPA reference](https://docs.spring.io/spring-data/jpa/reference/); [Spring Boot SQL data access](https://docs.spring.io/spring-boot/reference/data/sql.html)

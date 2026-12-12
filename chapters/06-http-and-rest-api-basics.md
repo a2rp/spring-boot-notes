@@ -106,3 +106,7 @@ Request: `POST /api/books` with JSON body `{"title":"Dune"}` and `Content-Type: 
 - Status codes are part of the contract, not decoration.
 - Use query parameters for filters and pagination, and headers for metadata.
 - Test APIs with real requests so you can inspect status, headers, and JSON.
+
+## References
+
+- [Spring Boot reference](https://docs.spring.io/spring-boot/reference/); [Spring MVC reference](https://docs.spring.io/spring-framework/reference/web/webmvc.html); [Spring REST service guide](https://spring.io/guides/gs/rest-service)

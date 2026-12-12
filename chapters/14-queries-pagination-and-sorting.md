@@ -96,3 +96,7 @@ Bind the query parameters in the controller or a validated request object. Requi
 - Return a stable DTO instead of exposing persistence or framework response shapes accidentally.
 - Define a deterministic sort order and allow-list client-visible sort fields.
 - Measure query performance before adding indexes or advanced cursor pagination.
+
+## References
+
+- [Spring Boot reference](https://docs.spring.io/spring-boot/reference/); [Spring Boot getting started](https://spring.io/projects/spring-boot)
