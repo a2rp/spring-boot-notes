@@ -1,12 +1,12 @@
 # 00. Java, HTTP, and Terminal Basics
 
-## What you will learn
+## Learning goals
 
-Spring Boot is a Java framework. Before building a web application, it helps to know what a Java class and method are, how to run a command in a project folder, and how a browser or API client exchanges data with a server. You do not need advanced Java, networking, or command-line experience yet. This chapter introduces only the pieces used in the course.
+This course builds Spring Boot applications in Java. You do not need to be an expert before beginning, but understanding a few Java, terminal, and web concepts will make the examples easier to follow. By the end of this chapter, you should be able to read a small Java class, run a command from a project folder, and explain the parts of an HTTP request and response.
 
-## Java classes, objects, and methods
+## Java: classes, objects, fields, and methods
 
-A class defines a kind of object. An object is one value created from that class. A method is an operation the class can perform. Java types describe what values a method expects and returns, which lets the compiler detect many mistakes before the program runs.
+A class is a definition for a kind of object. An object is one concrete value made from that definition. A field stores data on an object. A constructor prepares a new object. A method performs work and may return a value.
 
 ~~~java
 class Book {
@@ -21,113 +21,124 @@ class Book {
     }
 }
 
-class GreetingExample {
-    String greeting(Book book) {
-        return "Now reading: " + book.title();
+class Shelf {
+    String label(Book book) {
+        return "Reading: " + book.title();
     }
 }
 ~~~
 
-`Book` is a class. `book` is a variable referring to a particular Book object. `title()` and `greeting(...)` are methods. The method `greeting` needs a Book and returns a String. The `private` field prevents other classes from changing the title directly; the constructor sets it when the object is made.
+Here, `Book` and `Shelf` are classes. `title` is a field. `Book(String title)` is the constructor. `label` is a method that accepts a `Book` and returns a `String`. The `private` keyword prevents other classes from changing the field directly. `final` means the field is assigned once and then kept unchanged.
 
-Modern Java also has records for small immutable data carriers:
-
-~~~java
-record BookView(long id, String title) {}
-
-BookView view = new BookView(7, "Dune");
-System.out.println(view.title());
-~~~
-
-The record generates a constructor and accessor methods. Spring can later convert records to JSON responses. Use ordinary classes when an object has behavior or mutable state; use records for simple data values.
-
-## Collections and simple decisions
-
-A List holds an ordered group of values. An `if` statement chooses what to do based on a condition.
+Java is statically typed: variables and method parameters have declared types. A `String` is text, `int` is a whole number, `boolean` is true or false, and `List<Book>` is an ordered group of books. The compiler can catch a mismatch before the application starts.
 
 ~~~java
-List<String> titles = List.of("Dune", "Kindred", "Beloved");
-for (String title : titles) {
-    if (title.length() > 5) {
-        System.out.println(title);
+List<String> names = List.of("Mina", "Raj", "Lee");
+for (String name : names) {
+    if (name.length() >= 4) {
+        System.out.println(name);
     }
 }
 ~~~
 
-This prints `Kindred` and `Beloved`. Java uses braces to mark blocks, and statements usually end with semicolons. You will see these same classes, methods, lists, and conditions inside Spring services.
+This prints Mina and Raj. The loop processes each value, and the `if` statement only runs its block when the condition is true. Spring application code uses the same classes, methods, lists, and conditions.
 
-## What is HTTP?
+### Records for simple data
 
-HTTP is a request-and-response protocol. A client (browser, mobile app, or command-line tool) sends a request to a server. A request has a method, a path, headers, and sometimes a body. The server replies with a status code, headers, and sometimes a body.
+A record is a concise Java type for data that should not change after creation. Java generates a constructor and accessor methods for its components:
 
-For example, a request to `GET /api/books/7` asks for book 7. A response could be status `200 OK` and this JSON body:
+~~~java
+record BookSummary(long id, String title) {}
 
-~~~json
-{
-  "id": 7,
-  "title": "Dune"
-}
+BookSummary summary = new BookSummary(12, "Dune");
+System.out.println(summary.title());
 ~~~
 
-JSON is a text format for structured data. Object fields have names and values. A JSON string needs double quotes; numbers are not quoted. A request that creates a book might use `POST /api/books`, a `Content-Type: application/json` header, and a body such as `{"title":"Dune"}`.
+Records are useful for request and response data. They are not a replacement for every class: use a normal class when you need mutable state, inheritance, or a more involved lifecycle.
 
-Common methods:
+## The terminal and the project directory
 
-- `GET` reads data.
-- `POST` creates a resource or asks the server to perform an operation.
-- `PUT` replaces a resource.
-- `PATCH` changes part of a resource.
-- `DELETE` removes a resource.
-
-Common responses include `200 OK` (request succeeded), `201 Created` (a resource was created), `204 No Content` (succeeded without a body), `400 Bad Request` (the input is invalid), `401 Unauthorized` (authentication is missing or invalid), `403 Forbidden` (the user is known but not allowed), and `404 Not Found` (the resource does not exist).
-
-## Your terminal and project folder
-
-A terminal runs commands. Before running a build command, move into the project root—the folder containing `pom.xml` and `mvnw.cmd` or `mvnw`. The Maven Wrapper uses the Maven version configured for that project.
+A terminal runs commands. The project root is the folder containing project files such as `pom.xml` and the Maven wrapper (`mvnw` or `mvnw.cmd`). Build commands must run from this folder so Maven can find the project configuration.
 
 ~~~powershell
-cd path\to\my-library
-dir
+cd D:\projects\my-library
+Get-ChildItem
 .\mvnw.cmd test
 ~~~
 
 ~~~sh
-cd path/to/my-library
+cd ~/projects/my-library
 ls
 ./mvnw test
 ~~~
 
-If the command says the wrapper cannot be found, you are likely in the wrong folder. On Windows, use `mvnw.cmd`; on macOS or Linux, use `./mvnw`. A running web server usually stays attached to the terminal; press `Ctrl+C` to stop it.
+Use `mvnw.cmd` in Windows PowerShell and `./mvnw` in macOS or Linux terminals. The wrapper downloads and uses the Maven distribution selected by the project, so the same project can build consistently on different computers. If the terminal says `pom.xml` cannot be found, check your current folder before changing the build configuration.
 
-## Try an HTTP request
+## HTTP: clients ask, servers answer
 
-After a later chapter starts your application, ask a local endpoint for a response:
+HTTP is the request-and-response protocol used by browsers and APIs. A client might be a browser, a mobile app, another server, or a command-line tool. A request contains a method, a path, headers, and sometimes a body. The server replies with a status code, headers, and sometimes a body.
 
-~~~sh
-curl -i http://localhost:8080/api/books/7
+For example, `GET /api/books/12` asks the server to return book 12. The response might have status `200 OK`, a `Content-Type: application/json` header, and this body:
+
+~~~json
+{
+  "id": 12,
+  "title": "Dune"
+}
 ~~~
 
-The `-i` option displays the status and response headers as well as the body. `localhost` means your own computer. Port `8080` is a common default, but the application can use a different port.
+JSON is text organized into objects and arrays. Object keys and string values use double quotes. Numbers and booleans are not quoted. A request that creates a book might use `POST /api/books`, specify `Content-Type: application/json`, and send `{"title":"Dune"}` as its body.
+
+Common HTTP methods:
+
+- `GET` reads a resource and should not change it.
+- `POST` commonly creates a resource or starts an operation.
+- `PUT` replaces a resource representation.
+- `PATCH` changes part of a resource.
+- `DELETE` removes a resource.
+
+Common status codes:
+
+- `200 OK`: the request succeeded and usually has a response body.
+- `201 Created`: a resource was created; the response may include its URL in a `Location` header.
+- `204 No Content`: the operation succeeded and has no response body.
+- `400 Bad Request`: the input is missing or invalid.
+- `401 Unauthorized`: authentication is missing or invalid.
+- `403 Forbidden`: the caller is authenticated but lacks permission.
+- `404 Not Found`: the requested resource does not exist.
+- `500 Internal Server Error`: an unexpected server failure occurred.
+
+## Try a local request
+
+When a later chapter starts a local application, use curl to inspect its response:
+
+~~~sh
+curl -i http://localhost:8080/api/books/12
+~~~
+
+The `-i` option prints status and headers. `localhost` means your own computer. Port 8080 is a common default, but the application can be configured to use another port. A server usually keeps running in its terminal; press Ctrl+C there to stop it.
 
 ## Exercises
 
-1. In the Book example, identify the class, field, constructor, and method.
-2. What is the difference between `GET /api/books/7` and `POST /api/books`?
-3. Which status best represents a successfully created book?
-4. The terminal says `pom.xml` cannot be found. What should you check?
-5. What does the `Content-Type: application/json` request header describe?
+1. In the first Java example, name the classes, field, constructor, and method.
+2. What is the difference between `GET /api/books/12` and `POST /api/books`?
+3. Which status is most suitable when a book was successfully created?
+4. The build says it cannot find `pom.xml`. What should you check first?
+5. What does `Content-Type: application/json` tell the server?
+6. A client is signed in but not allowed to delete a book. Is 401 or 403 more appropriate?
 
-### Answers
+### Exercise answers
 
-1. `Book` is the class; `title` is its field; `Book(String title)` is the constructor; `title()` is a method.
-2. GET asks to read the book with id 7. POST sends data to create a book in the collection.
-3. `201 Created`; a useful API also returns a Location header pointing to the new book.
-4. Check that the terminal is in the project root, the folder containing `pom.xml`.
-5. It tells the server that the request body is JSON, so it can decode the body correctly.
+1. The classes are `Book` and `Shelf`; `title` is the field; `Book(String title)` is the constructor; `label` is the method.
+2. GET reads one existing resource. POST sends data to create a resource in the collection.
+3. `201 Created`, often with a Location header identifying the new resource.
+4. Confirm the terminal is in the project root containing `pom.xml`.
+5. It tells the server how to interpret the request body: as JSON.
+6. 403, because the caller is known but does not have permission.
 
-## Challenge: design and explain a create request
+## Challenge: write and explain a create request
 
-Write down an HTTP request for a client creating a book titled `Dune`, then explain the response you expect.
+Write an HTTP request that creates a book titled Dune. Then describe a successful response and an invalid-input response.
 
 ### Challenge answer
 
@@ -139,12 +150,12 @@ Content-Type: application/json
 {"title":"Dune"}
 ~~~
 
-The server should validate the title, store the book, and reply with `201 Created`. The response may include a `Location: /api/books/42` header and a JSON representation containing the generated id. If the title is blank, a well-designed API should return `400 Bad Request` with a readable validation error.
+If the title passes validation and the book is saved, return `201 Created`, a Location header such as `/api/books/42`, and optionally the created book as JSON. If the title is blank, return `400 Bad Request` with a safe, readable validation message. Do not return a stack trace to the client.
 
 ## Key takeaways
 
-- Classes describe objects; methods perform work; types describe expected values.
-- HTTP is a structured request followed by a response.
-- JSON carries structured values, and status codes tell clients what happened.
-- Run Maven Wrapper commands from the project root.
-- These foundations are enough to begin building Spring Boot examples; the course will explain each new Java and web idea as it appears.
+- Classes define objects; fields store data; methods perform work.
+- The Maven wrapper builds a project when run from its root directory.
+- HTTP requests contain a method and path, and may also contain headers and a body.
+- Status codes and JSON responses let clients understand what happened.
+- These basics are enough to start; later chapters explain the Spring-specific pieces.

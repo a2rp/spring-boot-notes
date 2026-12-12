@@ -1,0 +1,70 @@
+# Spring Boot from Zero: Complete Beginner Study Notes
+
+A hands-on learning path for building Java web applications with Spring Boot. The course starts with essential Java, terminal, and HTTP concepts, then moves through APIs, databases, security, testing, operations, and deployment. Each chapter is intended to contain beginner-friendly explanations, multiple worked examples, guided exercises with answers, and a solved challenge.
+
+## Who these notes are for
+
+These notes are for learners who know a little Java or are willing to learn Java concepts as they appear. You should be comfortable editing files and running commands in a terminal. Prior Spring experience is not required. The early chapters build vocabulary gradually; later chapters combine the ideas into a complete REST API.
+
+## How to study
+
+1. Read chapters in order. The course builds from a first application toward a complete service.
+2. Type the examples instead of only copying them. Run them and observe the output.
+3. Change one value, URL, or rule at a time. Predict the result before running the app.
+4. Try each exercise before reading its answer. If an answer is unclear, make a small test project and verify it.
+5. Complete the capstone using the earlier chapters as references.
+6. Keep a small error log: record the error message, its cause, and the fix that worked.
+
+## Tools and version guidance
+
+You will need a JDK supported by the Spring Boot release you choose, a code editor, and a terminal. The examples use Maven Wrapper commands so Maven does not need to be installed globally. Generate a starter project with [Spring Initializr](https://start.spring.io/) and add dependencies only when a chapter needs them. Java and starter requirements change between Spring Boot releases; check the official Spring Boot documentation for the version selected for your project.
+
+## Course map
+
+| Chapter | Topic | Status |
+|---|---|---|
+| 00 | [Java, HTTP, and terminal basics](chapters/00-prerequisites-java-http-and-terminal.md) | Complete |
+| 01 | [Spring and Spring Boot overview](chapters/01-spring-and-spring-boot-overview.md) | In progress |
+| 02 | [Create and run your first application](chapters/02-create-and-run-your-first-application.md) | Planned |
+| 03 | [Project files, packages, and build tools](chapters/03-project-files-packages-and-build-tools.md) | Planned |
+| 04 | [Inversion of control and dependency injection](chapters/04-inversion-of-control-and-dependency-injection.md) | Planned |
+| 05 | [Configuration properties and profiles](chapters/05-configuration-properties-and-profiles.md) | Planned |
+| 06 | [HTTP and REST API basics](chapters/06-http-and-rest-api-basics.md) | Planned |
+| 07 | [Controllers, routes, and request parameters](chapters/07-controllers-routes-and-request-parameters.md) | Planned |
+| 08 | [JSON, DTOs, and response design](chapters/08-json-dtos-and-response-design.md) | Planned |
+| 09 | [Input validation and user-friendly errors](chapters/09-input-validation-and-user-friendly-errors.md) | Planned |
+| 10 | [Exception handling and API error format](chapters/10-exception-handling-and-api-error-format.md) | Planned |
+| 11 | [Services, business rules, and layering](chapters/11-services-business-rules-and-layering.md) | Planned |
+| 12 | [SQL basics and data modeling](chapters/12-sql-database-basics-and-data-modeling.md) | Planned |
+| 13 | [JPA entities and Spring Data repositories](chapters/13-jpa-entities-and-spring-data-repositories.md) | Planned |
+| 14 | [Queries, pagination, and sorting](chapters/14-queries-pagination-and-sorting.md) | Planned |
+| 15 | [Transactions and data integrity](chapters/15-transactions-and-data-integrity.md) | Planned |
+| 16 | [Schema migrations and database environments](chapters/16-schema-migrations-and-database-environments.md) | Planned |
+| 17 | [Authentication, passwords, and Spring Security](chapters/17-authentication-passwords-and-spring-security.md) | Planned |
+| 18 | [Authorization, roles, CORS, and CSRF](chapters/18-authorization-roles-cors-and-csrf.md) | Planned |
+| 19 | [Testing Java services and web APIs](chapters/19-testing-java-services-and-web-apis.md) | Planned |
+| 20 | [API documentation and versioning](chapters/20-api-documentation-and-versioning.md) | Planned |
+| 21 | [Calling other APIs, timeouts, and retries](chapters/21-calling-other-apis-timeouts-and-retries.md) | Planned |
+| 22 | [File uploads and static resources](chapters/22-file-uploads-and-static-resources.md) | Planned |
+| 23 | [Scheduled tasks and background jobs](chapters/23-scheduled-tasks-and-background-jobs.md) | Planned |
+| 24 | [Logging, Actuator, health, and observability](chapters/24-logging-actuator-health-and-observability.md) | Planned |
+| 25 | [Build JARs, Docker, and deployment](chapters/25-build-jars-docker-and-deployment.md) | Planned |
+| 26 | [Capstone: build a complete REST API](chapters/26-capstone-build-a-complete-rest-api.md) | Planned |
+| 27 | [Practice exercises, challenges, and solutions](chapters/27-practice-exercises-challenges-and-solutions.md) | Planned |
+| 28 | [Glossary, troubleshooting, and next steps](chapters/28-glossary-troubleshooting-and-next-steps.md) | Planned |
+
+## Learning outcomes
+
+By the end of the course, you should be able to generate and run a Spring Boot project; explain how beans and dependency injection work; design HTTP endpoints and DTOs; validate input and return consistent errors; implement service and repository layers; persist data safely with migrations and transactions; add authentication and authorization; test important behavior; document and monitor an API; and package and deploy a small application.
+
+## Capstone project
+
+The course builds toward a reading-list API. The finished application should let clients create, view, search, update, and delete books; validate input; persist records in a relational database; return consistent errors; protect write operations; include automated tests and API documentation; and expose a safe health check. The capstone chapter will give a step-by-step implementation plan and a final verification checklist.
+
+## Safety and good practice
+
+Never commit passwords, API keys, private certificates, or real user data. Do not expose management endpoints publicly without access controls. Use database constraints in addition to application validation. Treat external network calls and uploaded files as untrusted inputs. Examples are teaching material: review configuration and security requirements before using code in production.
+
+## License
+
+These notes are shared under the MIT License. See [LICENSE](LICENSE).
