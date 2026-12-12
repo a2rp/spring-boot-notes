@@ -42,7 +42,7 @@ You will need a JDK supported by the Spring Boot release you choose, a code edit
 | 16 | [Schema migrations and database environments](chapters/16-schema-migrations-and-database-environments.md) | Complete |
 | 17 | [Authentication, passwords, and Spring Security](chapters/17-authentication-passwords-and-spring-security.md) | Complete |
 | 18 | [Authorization, roles, CORS, and CSRF](chapters/18-authorization-roles-cors-and-csrf.md) | Complete |
-| 19 | [Testing Java services and web APIs](chapters/19-testing-java-services-and-web-apis.md) | Planned |
+| 19 | [Testing Java services and web APIs](chapters/19-testing-java-services-and-web-apis.md) | Complete |
 | 20 | [API documentation and versioning](chapters/20-api-documentation-and-versioning.md) | Planned |
 | 21 | [Calling other APIs, timeouts, and retries](chapters/21-calling-other-apis-timeouts-and-retries.md) | Planned |
 | 22 | [File uploads and static resources](chapters/22-file-uploads-and-static-resources.md) | Planned |
