@@ -246,3 +246,7 @@ Good follow-up topics include deeper Java, SQL query planning, database indexing
 - [ ] I can reproduce a defect, isolate its cause, fix it, and add a check to prevent recurrence.
 
 Finishing the notes is a starting point. The durable skill is being able to explain a behavior, verify it with a small example, and improve it safely when the application changes.
+
+## References
+
+- [Spring Boot reference](https://docs.spring.io/spring-boot/reference/); [Spring Boot getting started](https://spring.io/projects/spring-boot); [Spring guides](https://spring.io/guides)

@@ -96,3 +96,7 @@ A developer proposes `GET /deleteBook?id=12`, accepts a JPA entity as the reques
 - [ ] Can I package and run the app using configuration outside the artifact?
 
 If any item is unclear, revisit the linked chapter and build a tiny example before moving on.
+
+## References
+
+- [Spring Boot reference](https://docs.spring.io/spring-boot/reference/); [Spring Boot getting started](https://spring.io/projects/spring-boot); [Spring guides](https://spring.io/guides)

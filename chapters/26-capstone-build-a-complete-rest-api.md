@@ -153,3 +153,7 @@ Associate each book/list entry with an owner identity derived from the authentic
 - [ ] Unit, web, persistence, and security tests pass.
 - [ ] The README/API docs show requests, responses, and local setup.
 - [ ] Secrets are external and the packaged app starts successfully.
+
+## References
+
+- [Spring Boot reference](https://docs.spring.io/spring-boot/reference/); [Spring REST service guide](https://spring.io/guides/gs/rest-service); [Spring MVC reference](https://docs.spring.io/spring-framework/reference/web/webmvc.html)
